@@ -2,7 +2,7 @@
 export default {
   providers: [
     {
-      domain: "https://cercatuyo.netlify.app",
+      domain: "https://cerca-tuyo1-8vmu.vercel.app/",
       applicationID: "convex",
     },
   ],
